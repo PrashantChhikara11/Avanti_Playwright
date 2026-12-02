@@ -11,9 +11,8 @@ Pipeline Stages:
 6. Post Actions:        Archives reports, publishes Allure + HTML reports and emails the build result.
 
 Requirements:
-- Plugins: Pipeline, Git, HTML Publisher, Allure, Email Extension, Credentials Binding
+- Plugins: Pipeline, Git, HTML Publisher, Allure, Email Extension
 - Tools:   Allure Commandline installation (Manage Jenkins > Tools)
-- Credential: Secret text with ID "GOREST_TOKEN" (GoRest API token, masked in logs)
 */
 
 pipeline {
@@ -39,7 +38,6 @@ pipeline {
   }
   environment {
     CI = '1'
-    GOREST_TOKEN = credentials('GOREST_TOKEN')
   }
   stages {
     stage('🔄 Checkout') {
