@@ -1,0 +1,44 @@
+[
+  {
+    "testName": "Auto Loans page",
+    "path": "/products/auto-loans/",
+    "heading": "Auto Loans",
+    "title": "Auto Loans - Avanti Finance"
+  },
+  {
+    "testName": "Business Loans page",
+    "path": "/products/business-loans/",
+    "heading": "Business Loans",
+    "title": "Business Loans - Avanti Finance"
+  },
+  {
+    "testName": "Personal Loans page",
+    "path": "/products/personal-loans/",
+    "heading": "Personal Loans",
+    "title": "Personal Loans - Avanti Finance"
+  },
+  {
+    "testName": "Property Loans page",
+    "path": "/products/home-loans/",
+    "heading": "Property Loans",
+    "title": "Home Loans - Avanti Finance"
+  },
+  {
+    "testName": "Rates & Fees page",
+    "path": "/rates-fees/",
+    "heading": "Rates & Fees",
+    "title": "Rates & Fees - Avanti Finance"
+  },
+  {
+    "testName": "FAQs page",
+    "path": "/faqs/",
+    "heading": "Frequently Asked Questions",
+    "title": "FAQs - Avanti Finance"
+  },
+  {
+    "testName": "Contact Us page",
+    "path": "/contact-us/",
+    "heading": "Get In Touch",
+    "title": "Contact Us - Avanti Finance"
+  }
+]
